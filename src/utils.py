@@ -150,7 +150,8 @@ def post_process_Ef(problem, sol, filename):
     fibers = mesh.cell_data["fiber"][0][:, 0, :]
     F = get_F(problem.fes[0], sol).mean(axis=1)
     E = get_E(problem.fes[0], sol).mean(axis=1)
-    vals = F.T @ E @ F @ fibers
+    f = np.einsum('nij,nj->ni', F, fibers)
+    vals = np.einsum('ni,nij,nj->n', f, E, f)
     return vals
 
 def post_process_F(problem, sol, filename):
@@ -175,5 +176,6 @@ def post_process_Tf(problem, sol, filename):
     fibers = mesh.cell_data["fiber"][0][:, 0, :]    
     F = get_F(problem.fes[0], sol).mean(axis=1)
     T = get_T(problem.fes[0], sol).mean(axis=1)
-    vals = F.T @ T @ F @ fibers
+    f = np.einsum('nij,nj->ni', F, fibers)
+    vals = np.einsum('ni,nij,nj->n', f, T, f)
     return vals
