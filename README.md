@@ -11,5 +11,14 @@ Primary development, CARDIAX: https://github.com/WCCMS-UTAustin/CARDIAX
 
 SciML capability integrated with CARDIAX, NNFE: https://github.com/BenThomas324/NNFE
 
+## What's here
+- `inv_prob.py` — inverse solve driver (fits TCa to match PV loop volume targets)
+- `PV_setup.py` — VHL problem definition, material model, boundary conditions
+- `utils.py` — mesh/surface processing, volume calculation, post-processing
+- `slice_plot.py` — visualization of solution fields on LV slice
+- `paths.py` — file path config
+- `test.py` — Speed benchmark of CARDIAX
+- Mesh files, input data, and resulting solution fields.
+
 ## Environment
 No frozen environment/container exists for this run. Dependencies drifted over the ~1 year this sat pre-submission. Not reconstructable with confidence — treat this as a record of what was run, not a runnable package.
