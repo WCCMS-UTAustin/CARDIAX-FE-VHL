@@ -1,6 +1,6 @@
 # CARDIAX-FE-VHL (Archival)
 
-This repository contains the finite element inverse-solve code used to generate the traditional-FE VHL results in CARDIAX: A JAX-based platform for Rapid Cardiac Finite Element Simulations. These results were generated in Spring of 2025.
+This repository contains the finite element inverse-solve code used to generate the traditional-FE VHL results in CARDIAX: A JAX-based platform for Rapid Cardiac Finite Element Simulations, preprinted [here](https://engrxiv.org/preprint/view/4923). These results were generated in Spring of 2025.
 
 ![alt text](img/VHL_beat.png)
 
